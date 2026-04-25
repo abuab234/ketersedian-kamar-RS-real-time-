@@ -1,0 +1,192 @@
+{
+	"compiler": {
+		"version": "0.8.19+commit.7dd6d404"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "walletRS",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "namaRS",
+						"type": "string"
+					}
+				],
+				"name": "RSBaruTerdaftar",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
+						"name": "walletRS",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "namaRS",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "jumlahKamar",
+						"type": "uint256"
+					}
+				],
+				"name": "StatusKamarDiperbarui",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_walletRS",
+						"type": "address"
+					}
+				],
+				"name": "cekKamar",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "nama",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "sisaKamar",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "_walletRS",
+						"type": "address"
+					},
+					{
+						"internalType": "string",
+						"name": "_namaRS",
+						"type": "string"
+					}
+				],
+				"name": "daftarRS",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"name": "databaseRS",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "namaRS",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "kamarTersedia",
+						"type": "uint256"
+					},
+					{
+						"internalType": "bool",
+						"name": "statusAktif",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "kementerianKesehatan",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_jumlahSisa",
+						"type": "uint256"
+					}
+				],
+				"name": "updateKamar",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"KamarRS.sol": "SistemKamarRS"
+		},
+		"evmVersion": "paris",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"KamarRS.sol": {
+			"keccak256": "0x2f2f01592943a0e91b45c3cb3674fe422bb4060f45a4acf79f377f486ce62e81",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3a89b1d51faef83155fe7cf7cba6ff942a9f2dec200933e0cb630dad2bed0fb3",
+				"dweb:/ipfs/QmT4H9nxWm1E6LJSDLEZqSZa2msJ8kRLr4yWNRpf1AKkPR"
+			]
+		}
+	},
+	"version": 1
+}
